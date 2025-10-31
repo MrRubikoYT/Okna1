@@ -1,0 +1,64 @@
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\bin\Debug\Okna1DB.mdf
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\bin\Debug\Okna1DB_log.ldf
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\bin\Debug\Okna1.exe.config
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\bin\Debug\Okna1.exe
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\bin\Debug\Okna1.pdb
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.csproj.AssemblyReference.cache
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.Properties.Resources.resources
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.csproj.GenerateResource.cache
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.csproj.CoreCompileInputs.cache
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.exe
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.pdb
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.FormClient.resources
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.FormMaterial.resources
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.FormPetli.resources
+C:\Users\Kurt\Desktop\Okna1\Okna1\bin\Debug\Okna1DB.mdf
+C:\Users\Kurt\Desktop\Okna1\Okna1\bin\Debug\Okna1DB_log.ldf
+C:\Users\Kurt\Desktop\Okna1\Okna1\bin\Debug\Okna1.exe.config
+C:\Users\Kurt\Desktop\Okna1\Okna1\bin\Debug\Okna1.exe
+C:\Users\Kurt\Desktop\Okna1\Okna1\bin\Debug\Okna1.pdb
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.csproj.AssemblyReference.cache
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.FormClient.resources
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.FormMaterial.resources
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.FormPetli.resources
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.Properties.Resources.resources
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.csproj.GenerateResource.cache
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.csproj.CoreCompileInputs.cache
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.exe
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.pdb
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.FormRuchka.resources
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.FormZamok.resources
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.FormGlav.resources
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.FormSostav.resources
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.FormZakaz.resources
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.FormGlav.resources
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.FormLogin.resources
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.FormRuchka.resources
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.FormSostav.resources
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.FormZakaz.resources
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.FormZamok.resources
+C:\Users\Kurt\Desktop\Okna1\Okna1\obj\Debug\Okna1.FormLogin.resources
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.FormOtchet.resources
+C:\Users\Student307\Desktop\Троцко СВ 22-31\Okna1\Okna1\obj\Debug\Okna1.csproj.ResolveComReference.cache
+C:\Users\Rubiko\source\repos\Okna1\bin\Debug\Okna1DB.mdf
+C:\Users\Rubiko\source\repos\Okna1\bin\Debug\Okna1DB_log.ldf
+C:\Users\Rubiko\source\repos\Okna1\bin\Debug\Okna1.exe.config
+C:\Users\Rubiko\source\repos\Okna1\bin\Debug\Okna1.exe
+C:\Users\Rubiko\source\repos\Okna1\bin\Debug\Okna1.pdb
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.csproj.AssemblyReference.cache
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.csproj.ResolveComReference.cache
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.FormClient.resources
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.FormGlav.resources
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.FormLogin.resources
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.FormMaterial.resources
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.FormOtchet.resources
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.FormPetli.resources
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.FormRuchka.resources
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.FormSostav.resources
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.FormZakaz.resources
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.FormZamok.resources
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.Properties.Resources.resources
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.csproj.GenerateResource.cache
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.csproj.CoreCompileInputs.cache
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.exe
+C:\Users\Rubiko\source\repos\Okna1\obj\Debug\Okna1.pdb
